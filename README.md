@@ -1,2 +1,4 @@
 # datago
-an orderflow charting app that suitable for beginner, buy license to use it for longer time
+an orderflow charting app that suitable for beginner
+simple setup that can be done in 5 minutes
+cheapest orderflow app in global
